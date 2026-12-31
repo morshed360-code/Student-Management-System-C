@@ -22,3 +22,6 @@ A lightweight, console-based **Student Management System** developed in C. This 
 1. **Clone the repository:**
 ```bash
 git clone https://github.com/morshed360-code/Student-Management-System-C.git  
+```
+  ## 👤 Author
+* **Morshed** - [@morshed360-code](https://github.com/morshed360-code)
